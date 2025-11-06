@@ -1,10 +1,19 @@
-﻿# Ignore data and temp files
+﻿# keep data out of GitHub
 data/
+outputs/
 *.csv
 *.tsv
 *.gz
 *.zip
 *.parquet
-*.log
+
+# python junk
 __pycache__/
 .ipynb_checkpoints/
+*.log
+.env
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
