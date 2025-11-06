@@ -1,0 +1,10 @@
+﻿# Ignore data and temp files
+data/
+*.csv
+*.tsv
+*.gz
+*.zip
+*.parquet
+*.log
+__pycache__/
+.ipynb_checkpoints/
