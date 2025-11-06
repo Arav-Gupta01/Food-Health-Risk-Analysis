@@ -1,0 +1,10 @@
+﻿# data
+*.tsv
+*.csv
+*.parquet
+*.gz
+*.zip
+/data/
+/outputs/
+/__pycache__/
+.ipynb_checkpoints/
